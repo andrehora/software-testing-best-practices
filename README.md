@@ -95,9 +95,7 @@ Reference:
 
 ### 2. Write descriptive test names
 
-A name like `returns_404_when_user_not_found` explains intent.
-
-`testGetUser2` does not.
+A name like `returns_404_when_user_not_found` explains intent. `testGetUser2` does not.
 
 When the good one fails, the name alone tells you what broke.
 
@@ -139,8 +137,7 @@ Keep tests readable, even at the cost of some duplication.
 
 A reader should understand a test without jumping through five helper functions.
 
-DAMP means Descriptive And Meaningful Phrases.  
-DRY means Don’t Repeat Yourself.
+DAMP means Descriptive And Meaningful Phrases. DRY means Don’t Repeat Yourself.
 
 ```python
 # Bad: the helper hides the setup
@@ -204,7 +201,7 @@ References:
 
 - [Test behaviors, not methods](https://testing.googleblog.com/2014/04/testing-on-toilet-test-behaviors-not.html)
 - [Software Engineering at Google (ch. 12)](https://abseil.io/resources/swe-book/html/ch12.html#test_behaviorscomma_not_methods)
-- [arXiv:2602.00761](https://arxiv.org/pdf/2602.00761)
+- [Test Behaviors, Not Methods! Detecting Tests Obsessed by Methods](https://arxiv.org/pdf/2602.00761)
 
 ### 7. Test via Public APIs
 
@@ -351,7 +348,7 @@ def test_negative_age_is_refused():
 
 Reference:
 
-- [Test polarity (PDF)](https://andrehora.github.io/pub/2024-fse-test-polarity.pdf)
+- [Test polarity](https://andrehora.github.io/pub/2024-fse-test-polarity.pdf)
 
 ### 13. Write tests for bug fixes
 
@@ -369,7 +366,7 @@ def test_average_of_empty_list_is_zero():
 
 References:
 
-- [arXiv:2602.02965](https://arxiv.org/pdf/2602.02965)
+- [Understanding Bug-Reproducing Tests: A First Empirical Study](https://arxiv.org/pdf/2602.02965)
 - [SQLite: regression testing](https://sqlite.org/testing.html#regression_testing)
 
 ### 14. Don’t test the framework or language
@@ -503,7 +500,7 @@ References:
 
 ### 19. Don’t let coverage drop
 
-New and modified lines matter most. Check coverage in CI and fail the build if a change lowers it.
+New and modified lines matter most. coverage in CI and fail the build if a change lowers it.
 
 Try Codecov and Coveralls to track coverage history.
 
@@ -550,13 +547,13 @@ References:
 - [mutmut](http://mutmut.readthedocs.io)
 - [StrykerJS](https://github.com/stryker-mutator/stryker-js)
 - [pitest](https://github.com/hcoles/pitest)
-- [arXiv:2102.11378](https://arxiv.org/pdf/2102.11378)
+- [Practical Mutation Testing at Scale: A view from Google](https://arxiv.org/pdf/2102.11378)
 
 ### 21. Consider property-based testing
 
-Property-based testing can verify invariants like “decode(encode(x)) == x” across many generated inputs. Check Hypothesis, fast-check, or QuickCheck.
+Property-based testing can verify invariants like “decode(encode(x)) == x” across many generated inputs. 
 
-Hypothesis tries many strings, including odd ones you might not think of.
+Check Hypothesis, fast-check, or QuickCheck. Hypothesis tries many strings, including odd ones you might not think of.
 
 ```python
 from hypothesis import given, strategies as st
