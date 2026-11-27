@@ -866,7 +866,7 @@ Reference:
 
 ### 35. Prefer state verification over interaction verification
 
-Check the result rather than verify(x).wasCalledWith(...), unless the interaction itself is the behavior, such as “an email was sent.”
+Check the result rather than `verify(x).wasCalledWith(...)`, unless the interaction itself is the behavior, such as "an email was sent".
 
 When sending an email is the behavior, checking the call is right.
 
