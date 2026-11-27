@@ -209,7 +209,7 @@ Exercise code the way its callers do. Public interfaces are stable contracts, wh
 
 Tests coupled to implementation break during harmless refactors.
 
-Rename or inline _subtotal and only the bad test breaks.
+Rename or inline `_subtotal` and only the bad test breaks.
 
 ```python
 # Bad: tests a private helper
