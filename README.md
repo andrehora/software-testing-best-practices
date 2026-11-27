@@ -624,7 +624,7 @@ No test should depend on another test’s execution order or leftover state.
 
 Avoid shared state and shared files.
 
-Each test builds its own state. For files, use pytest’s tmp_path folder.
+Each test builds its own state. For files, use pytest’s `tmp_path` folder.
 
 ```python
 # Bad: one list shared by all tests
